@@ -20,7 +20,7 @@ A desktop class scheduling app with various local search algorithms, such as Hil
 
 ## Contact
 
-- Email: 13523066@std.stei.itb.ac.id
+- Email: m.ghifary.k.p@gmail.com
 - Portfolio: [nuetaari.github.io](https://nuetaari.github.io)
 
 ---
